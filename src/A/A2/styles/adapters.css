@@ -1,0 +1,69 @@
+.ae-host {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.ae-host > input {
+  width: 230px;
+  max-width: 100%;
+}
+.ae-subnet {
+  white-space: nowrap;
+  border-bottom: 1px dashed #a8b7cb;
+  cursor: help;
+}
+.ae-subnet:hover,
+.ae-subnet:focus-visible {
+  color: #245ec7;
+  border-color: currentColor;
+}
+.ae-subnet-tip {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  position: fixed;
+  inset: auto;
+  margin: 0;
+  padding: 14px 16px;
+  width: min(298px, calc(100vw - 20px));
+  max-height: calc(100vh - 20px);
+  box-sizing: border-box;
+  background: white;
+  color: #627691;
+  border: 1px solid #dce5f2;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px #142b4924;
+  font:
+    13px/1.65 'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+  pointer-events: none;
+}
+.ae-subnet-tip > div {
+  display: flex;
+  justify-content: space-between;
+}
+.ae-subnet-tip strong {
+  color: #182e4a;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.ae-subnet-tip > strong {
+  display: block;
+  margin-bottom: 9px;
+}
+.ae-subnet-tip .ae-mask {
+  border-top: 1px solid #e4eaf1;
+  padding-top: 8px;
+}
+.ae-subnet-tip .ae-subnet-note {
+  display: block;
+  color: #235fbf;
+  font-size: 12px;
+  margin-top: 7px;
+}
+.ae-subnet-note span {
+  display: inline-block;
+  max-width: 100%;
+}
+.ae .ae-adapters tbody tr {
+  height: 60px;
+}

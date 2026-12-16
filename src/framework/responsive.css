@@ -1,0 +1,25 @@
+@container (max-width:730px) {
+  .gh-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .gh-tile {
+    padding: 10px;
+  }
+  .gh-scroll {
+    padding: 12px;
+    gap: 10px;
+  }
+  .gh-head {
+    gap: 8px;
+    padding: 10px;
+  }
+  .gh-head label {
+    flex: 1 0 28%;
+  }
+  .gh-tile strong {
+    font-size: 23px;
+  }
+  .gh-line time {
+    width: auto;
+  }
+}

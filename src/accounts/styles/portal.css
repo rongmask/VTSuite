@@ -1,0 +1,259 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font:
+    14px 'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+  color: #172c46;
+  background: #f3f6fb;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+button,
+a {
+  cursor: pointer;
+  text-decoration: none;
+}
+button {
+  border: 1px solid #d5deee;
+  border-radius: 7px;
+  padding: 8px 14px;
+  color: #235cc0;
+  background: white;
+}
+button:hover {
+  background: #edf4ff;
+}
+button.primary,
+button.selected {
+  background: #2865e6;
+  color: white;
+}
+button.red,
+.ae-error {
+  color: #c13f35;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+h1,
+h2 {
+  font-size: 21px;
+  margin: 0 0 10px;
+}
+.box {
+  background: white;
+  border: 1px solid #dfe6f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin: 22px;
+  overflow: auto;
+}
+.narrow {
+  max-width: 510px;
+}
+.box fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 17px;
+  min-width: 0;
+}
+.box input:not([type='checkbox']),
+.box select,
+.box textarea {
+  display: block;
+  padding: 10px 12px;
+  width: 100%;
+  border: 1px solid #d6dfec;
+  border-radius: 7px;
+  margin-top: 7px;
+  background: white;
+  outline-color: #2865e6;
+}
+.box input::placeholder {
+  color: #8998ad;
+  font-size: 13px;
+}
+.login {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(125deg, #eef4ff, #f8fafc);
+}
+.login .box {
+  width: min(410px, 92vw);
+  padding: 34px;
+  box-shadow: 0 18px 70px #13294810;
+}
+.login strong {
+  color: #2865e6;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+.login small {
+  font-size: 12px;
+  color: #71849d;
+}
+.login button {
+  padding: 12px;
+}
+.shell {
+  display: grid;
+  grid-template-columns: 186px minmax(0, 1fr);
+  height: 100vh;
+}
+aside {
+  display: flex;
+  flex-direction: column;
+  background: #132948;
+  color: #cbdaf1;
+  padding: 23px 12px;
+  gap: 8px;
+  overflow: auto;
+}
+aside strong {
+  color: white;
+  font-size: 18px;
+  padding: 4px 12px 24px;
+}
+aside button,
+aside a {
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  border: 0;
+  padding: 12px;
+}
+aside button:hover,
+aside a:hover {
+  background: #284569;
+}
+aside footer {
+  margin-top: auto;
+  padding: 12px;
+  overflow-wrap: anywhere;
+}
+aside footer button {
+  padding: 4px 0;
+}
+section {
+  min-width: 0;
+  overflow: auto;
+}
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin-top: 16px;
+  text-align: left;
+}
+td,
+th {
+  border-bottom: 1px solid #e4eaf1;
+  padding: 13px;
+  overflow-wrap: anywhere;
+}
+th {
+  background: #f6f8fb;
+}
+.box textarea::placeholder {
+  color: #8998ad;
+}
+.chat {
+  overflow: auto;
+  max-height: 58vh;
+  min-height: 30vh;
+}
+.chat p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 12px;
+  width: fit-content;
+  max-width: 85%;
+  background: #f4f6fa;
+  border-radius: 10px;
+}
+.chat p.user {
+  margin-left: auto;
+  background: #e7efff;
+}
+@media (max-width: 720px) {
+  .shell {
+    grid-template-columns: 125px minmax(0, 1fr);
+  }
+  .box {
+    margin: 8px;
+    padding: 12px;
+  }
+}
+
+.backup-reminder {
+  width:min(400px,90vw);
+  padding:24px;
+  border:1px solid #dfe6f0;
+  border-radius:12px;
+  color:#172c46;
+  box-shadow:0 16px 54px #13294824;
+}
+.backup-reminder::backdrop {background:#142b494d}
+.backup-reminder p {line-height:1.8;color:#526886;margin:8px 0 22px}
+.backup-reminder .actions {justify-content:flex-end}
+.management section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 22px;
+}
+.management section > .box {
+  margin: auto;
+  flex: none;
+  width: 100%;
+  max-height: 100%;
+}
+.management section > .box:has(> .actions > h2) {
+  margin-top: 0;
+}
+.management section > .box.narrow {
+  max-width: 510px;
+}
+.management table {
+  text-align: center;
+}
+.management td,
+.management th {
+  vertical-align: middle;
+}
+.management .box input[readonly] {
+  background: #f6f8fb;
+  color: #516580;
+}
+
+.personal{padding:12px;margin:auto;max-width:950px}
+.personal>a{display:inline-block;padding:10px;color:#2865e6}
+.personal .box{margin:0;padding:16px}
+.personal textarea{min-height:86px;resize:vertical}
+
+.management section > .project-settings {max-width:760px;margin-top:0}
+.project-settings small {color:#526886;line-height:1.7}
+.audit-search {display:grid;grid-template-columns:auto auto minmax(170px,1fr) auto auto;gap:12px;align-items:end;margin:16px 0}
+.audit-search button {min-height:40px}
+.audit-pages {justify-content:flex-end;flex-wrap:wrap;margin:14px 0}
+.audit-pages span:first-child {margin-right:auto}
+.audit-pages + table td:last-child {overflow-wrap:anywhere;max-width:420px}
+@media(max-width:1000px){.audit-search {grid-template-columns:1fr 1fr}.audit-search label:last-of-type{grid-column:1/-1}}

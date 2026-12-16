@@ -1,0 +1,24 @@
+.gh-shell .gh-agent.vt-workbench {
+  display: flex;
+  width: 360px;
+  flex: none;
+  height: 100%;
+  background: white;
+}
+.gh-agent.vt-workbench .vt-agent {
+  display: flex;
+  position: static;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+@container (max-width:950px) {
+  .gh-shell .gh-agent.vt-workbench {
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 10;
+    box-shadow: -8px 0 22px #18345722;
+    max-width: 100%;
+  }
+}

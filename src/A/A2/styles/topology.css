@@ -1,0 +1,283 @@
+.ae .ae-fullscreen {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.ae .ae-expanded {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  box-sizing: border-box;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  background: white;
+  padding: 14px;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: auto auto auto auto minmax(240px, 1fr);
+  overflow: auto;
+}
+.ae-expanded .ae-view-switch {
+  display: none;
+}
+.ae-expanded > .ae-tools,
+.ae-expanded > .ae-addnode,
+.ae-expanded > .ae-error {
+  grid-column: 1/-1;
+  margin: 0 0 10px;
+}
+.ae-expanded > .ae-map {
+  grid-column: 1;
+  grid-row: 5;
+  height: auto;
+  min-width: 0;
+  margin: 0;
+}
+.ae .ae-expanded > .ae-editor {
+  grid-column: 2;
+  grid-row: 5;
+  width: clamp(330px, 28vw, 460px);
+  overflow: auto;
+  margin: 0 0 0 12px;
+  box-sizing: border-box;
+}
+.ae-expanded .ae-ends,
+.ae-expanded .ae-endpoint .ae-form {
+  grid-template-columns: minmax(0, 1fr);
+}
+.ae-expanded .ae-editor .ae-summary {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.ae-expanded .ae-editor .ae-summary label:first-child {
+  grid-column: 1/-1;
+}
+.ae-expanded .ae-editor .ae-actions {
+  flex-wrap: wrap;
+}
+@media (max-width: 760px) {
+  .ae .ae-expanded {
+    display: flex;
+    flex-direction: column;
+  }
+  .ae-expanded > .ae-map {
+    flex: 1 0 300px;
+  }
+  .ae .ae-expanded > .ae-editor {
+    width: 100%;
+    max-height: 42vh;
+    margin: 8px 0 0;
+    flex-shrink: 0;
+  }
+}
+.ae-map {
+  height: clamp(320px, 43vh, 600px);
+  background: #f8faff;
+  border: 1px solid #dee6f3;
+  border-radius: 8px;
+  margin: 12px 0;
+  position: relative;
+}
+.ae-map .react-flow__controls-button {
+  padding: 4px;
+  min-height: 24px;
+  border-radius: 0;
+}
+.ae-device {
+  display: grid;
+  gap: 5px;
+  width: 248px;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+  padding: 14px;
+  background: white;
+  color: #233959;
+  border: 1px solid #a8bfdc;
+  border-radius: 10px;
+  box-shadow: 0 2px 7px #274e8512;
+}
+.ae-device.ae-server {
+  background: #ebf3ff;
+  border-color: #608eed;
+}
+.ae-device .react-flow__handle {
+  width: 13px;
+  height: 13px;
+  background: #2a6be0;
+  border: 2px solid white;
+}
+.ae-tools {
+  margin: 14px 0 8px;
+  padding: 10px;
+  background: #f5f8fd;
+  border-radius: 8px;
+}
+.ae-map:focus {
+  outline: none;
+}
+.ae-map .ae-picked .ae-device {
+  border-color: #2861e0;
+  box-shadow: 0 0 0 2px #abcaff;
+}
+.ae-nodeform {
+  display: grid;
+  gap: 6px;
+}
+.ae .ae-nodeform :is(input, select, button) {
+  min-width: 0;
+  min-height: 26px;
+  height: 30px;
+  padding: 3px 7px;
+  font-size: 12px;
+}
+.ae-nodeform label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.ae-nodeform label input {
+  flex: 1;
+}
+.ae-device .ae-ifhead small {
+  max-width: 112px;
+}
+.ae-device .ae-ifhead span {
+  font-size: 12px;
+}
+.ae-ifhead > div {
+  min-width: 0;
+}
+.ae-device strong {
+  font-size: 15px;
+}
+.ae-device strong small {
+  margin-left: 8px;
+  color: #265dd0;
+  font-weight: 500;
+}
+.ae-interface {
+  border-top: 1px solid #dbe6f6;
+  padding-top: 6px;
+  min-width: 0;
+}
+.ae-ifhead,
+.ae-port {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.ae-ifhead small {
+  display: block;
+  color: #637791;
+  font-size: 11px;
+  max-width: 150px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ae-device .ae-ifhead button.ae-link {
+  font-size: 12px;
+  padding: 0;
+  min-height: 26px;
+}
+.ae-port {
+  position: relative;
+  height: 32px;
+  flex-direction: row-reverse;
+  color: #205ac7;
+}
+.ae-port.incoming {
+  flex-direction: row;
+}
+.ae-port.outgoing {
+  flex-direction: row-reverse;
+}
+.ae-device .ae-port button {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 12px;
+  padding: 2px 4px;
+  min-height: 22px;
+}
+.ae-port.both {
+  color: #6540ba;
+}
+.ae-port.both .react-flow__handle {
+  background: #7752cf;
+}
+.ae-device .ae-port small {
+  font-size: 11px;
+  color: inherit;
+}
+.ae-port.tx {
+  color: #af500a;
+}
+.ae-port.tx .react-flow__handle {
+  background: #f18a29;
+}
+.ae-port .react-flow__handle-right {
+  right: -15px;
+}
+.ae-port .react-flow__handle-left {
+  left: -15px;
+}
+.ae-port b {
+  font:
+    600 13px Consolas,
+    monospace;
+  margin-left: 5px;
+}
+.ae-port.active,
+.ae-port:hover {
+  background: #dceaff;
+  border-radius: 5px;
+}
+.ae-row.ae-addnode > select {
+  max-width: 140px;
+}
+.ae-row.ae-addnode > input:last-of-type {
+  min-width: 190px;
+}
+.ae-inline-port {
+  display: grid;
+  grid-template-columns: 64px 1fr 28px 28px;
+  gap: 4px;
+  margin: 6px 0;
+}
+.ae .ae-inline-port :is(input, select, button) {
+  width: 100%;
+  min-width: 0;
+  min-height: 28px;
+  height: 28px;
+  padding: 2px 4px;
+  font-size: 12px;
+  box-sizing: border-box;
+}
+.ae .ae-inline-port button {
+  font-size: 16px;
+  line-height: 1;
+}
+.ae-device span {
+  font: 12px Consolas;
+  color: #35608e;
+}
+.ae-pin {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 38px;
+  padding: 0 18px;
+  background: #fff;
+  border-bottom: 1px solid #dce6f4;
+  color: #25466d;
+  font:
+    13px 'Microsoft YaHei UI',
+    sans-serif;
+  flex: none;
+}

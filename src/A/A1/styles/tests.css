@@ -1,0 +1,49 @@
+.ae-choice .ae-row {
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.ae-choice button.ae-link {
+  font-size: 12px;
+}
+.ae dialog.ae-options {
+  width: min(460px, 85vw);
+  margin: auto;
+  color: #182e4a;
+  box-shadow: 0 14px 50px #102a5126;
+}
+.ae-options::backdrop {
+  background: #10213d50;
+}
+.ae-options > p {
+  margin: 10px 0 16px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.ae-options small {
+  color: #64748b;
+}
+.ae-list {
+  max-height: 50vh;
+  overflow: auto;
+}
+.ae-option {
+  display: grid;
+  align-items: center;
+  grid-template-columns: 16px minmax(0, 1fr) 32px 32px 40px;
+  gap: 7px;
+  padding: 5px 3px;
+}
+.ae-option span {
+  cursor: grab;
+  color: #64748b;
+}
+.ae .ae-option button {
+  padding: 0;
+}
+.ae .ae-history-filter > input[type='date'] {
+  flex: 0 1 175px;
+  min-width: 145px;
+}
+.ae .ae-history-filter > input[type='search'] {
+  min-width: 190px;
+}

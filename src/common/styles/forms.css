@@ -1,0 +1,211 @@
+.gh-shell .ae {
+  color: #182e4a;
+  gap: 14px;
+  overflow: auto;
+  scrollbar-gutter: stable;
+}
+.ae fieldset {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  border: none;
+  min-width: 0;
+  padding: 0;
+  gap: 14px;
+}
+.ae h2,
+.ae h3,
+.ae p {
+  margin: 0;
+}
+.ae h2 {
+  font-size: 21px;
+  line-height: 34px;
+}
+.ae h3 {
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 30px;
+}
+.ae form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.ae-title,
+.ae-row,
+.ae-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.ae-title h2,
+.ae-row h3 {
+  margin-right: auto;
+}
+.ae-actions {
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+.ae-card {
+  padding: 20px 22px;
+  background: white;
+  border: 1px solid #dfe6f0;
+  border-radius: 11px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.ae .ae-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 24px;
+}
+.ae-form label {
+  font-size: 13px;
+  font-weight: 550;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+.ae-form label.ae-row {
+  flex-direction: row;
+  align-self: center;
+}
+.ae-form em {
+  color: #cc423e;
+  font-style: normal;
+}
+.ae-full {
+  grid-column: 1/-1;
+}
+.ae input:not([type='checkbox']),
+.ae select,
+.ae textarea,
+.ae output {
+  display: block;
+  box-sizing: border-box;
+  min-width: 0;
+  width: 100%;
+  border-radius: 7px;
+  background: #fff;
+  border: 1px solid #d6dfec;
+  min-height: 37px;
+  font:
+    400 13px 'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+  color: #223754;
+  padding: 8px 11px;
+}
+.ae output,
+.ae input[readonly] {
+  background: #f6f8fb;
+  color: #64748b;
+}
+.ae textarea {
+  resize: vertical;
+}
+.ae input::placeholder,
+.ae-form select:required:invalid,
+.ae textarea::placeholder {
+  color: #8998ad;
+}
+.ae-form select option:enabled {
+  color: #223754;
+}
+.ae input:focus,
+.ae select:focus,
+.ae textarea:focus {
+  outline: 2px solid #b9d2ff;
+  border-color: #4480e9;
+}
+.ae input[type='checkbox'] {
+  accent-color: #2865e6;
+  width: 16px;
+  height: 16px;
+}
+.ae .ae-row > input:not([type='checkbox']),
+.ae .ae-row > select {
+  flex: 1;
+  min-width: 130px;
+}
+.ae button {
+  white-space: nowrap;
+  min-height: 33px;
+}
+.ae button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.ae .ae-note {
+  border-radius: 8px;
+  padding: 11px 15px;
+  background: #e6f0fe;
+  color: #28579c;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.ae .ae-note button,
+.ae button.ae-link {
+  background: none;
+  border: 0;
+  color: #2560cb;
+  padding: 0;
+  min-height: auto;
+}
+.ae .ae-error,
+.ae button.ae-danger {
+  color: #c13f35;
+}
+.ae .ae-note.ae-error {
+  background: #fff1ef;
+}
+.ae .ae-help,
+.ae-card > p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #657792;
+  margin: 8px 0 14px;
+}
+.ae .ae-table {
+  overflow: auto;
+  max-width: 100%;
+  margin-top: 12px;
+}
+.ae table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 13px;
+  white-space: nowrap;
+  text-align: left;
+}
+.ae th,
+.ae td {
+  padding: 11px 12px;
+  border-bottom: 1px solid #e9eef6;
+}
+.ae th {
+  background: #f4f7fc;
+  color: #516580;
+  font-weight: 550;
+}
+.ae tr:hover td,
+.ae tr.ae-picked td {
+  background: #eef5ff;
+}
+.ae .ae-badge,
+.ae td button[aria-pressed='true'] {
+  color: #087d65;
+  background: #e2f7f0;
+  border: none;
+  padding: 5px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.ae .ae-empty {
+  text-align: center;
+  padding: 30px 0;
+  color: #6b7e99;
+}

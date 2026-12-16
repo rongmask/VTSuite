@@ -1,0 +1,60 @@
+.ae-run-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 12px 0 16px;
+  font-size: 13px;
+  color: #586c88;
+}
+.ae-run-legend > div,
+.ae-run-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.ae-run-state {
+  font-weight: 600;
+  color: #58677c;
+  white-space: nowrap;
+}
+.ae-run-state::before {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.ae-run-state[data-state='等待中'] {
+  color: #205fc9;
+}
+.ae-run-state[data-state='正常'] {
+  color: #008266;
+}
+.ae-run-state[data-state='异常'] {
+  color: #cc302b;
+}
+.ae .ae-wait-note {
+  display: block;
+  margin: 4px 0 0 15px;
+  color: #647592;
+  font-size: 12px;
+}
+.ae .ae-run-error {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  max-width: 340px;
+}
+.ae .ae-start-error {
+  max-width: min(100%, 48ch);
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.ae .ae-badge[data-error='true'] {
+  color: #b42318;
+  background: #feeceb;
+}
+.ae .ae-badge[data-muted='true'] {
+  color: #516481;
+  background: #edf2f8;
+}

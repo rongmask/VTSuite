@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "node-win-x64": "24.22.3",
+    "playwright-core": "1.56.1",
+    "pnpm": "11.28.5"
+  }
+}
